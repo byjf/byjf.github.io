@@ -7,7 +7,7 @@ is_contact: false
 <mark style="background: #f79768!important"><b>SELECTED PUBLICATIONS</b></mark>
 <br>
 <br>
-<ul style="list-style-type: none; padding-left: 0; margin-top: 12px;">
+<ul style="list-style-type: disc; padding-left: 20px; margin-top: 12px;">
 <li style="margin-bottom: 8px;"><a href="https://timberjournal.org/archive/provincial-yearning/" target="_blank"><i>Provincial Yearning</i></a> - TIMBER</li>
 <li style="margin-bottom: 8px;"><i style="text-decoration: underline wavy #f79768; text-decoration-thickness: 1.5px; text-underline-offset: 4px;">urgencies</i> - The Harvard Advocate, Queer Zine (print)</li>
 <li style="margin-bottom: 8px;"><a href="https://www.cortlandreview.com/issue-95/joefel-bolo/" target="_blank"><i>I Worry About My Future</i></a> - The Cortland Review</li>
