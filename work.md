@@ -4,7 +4,11 @@ is_contact: false
 ---
 <br>
 <br>
-<mark style="background: #f79768!important"><b>SELECTED PUBLICATIONS</b></mark>
+<mark style="background: transparent !important; border-bottom: 3px dotted #f79768; padding-bottom: 4px; letter-spacing: 0.05em; font-size: 20px;"><b>SELECTED PUBLICATIONS</b></mark>
+<br>
+<br>
+<br>
+Writing
 <br>
 <br>
 <ul style="list-style-type: disc; padding-left: 20px; margin-top: 12px;">
@@ -18,4 +22,12 @@ is_contact: false
 <li style="margin-bottom: 8px;"><a href="https://badapple.gay/2025/06/06/another-poem-about-the-gardener-and-the-boy/" target="_blank"><i>Another Poem About the Gardener and the Boy</i></a> - bad apple</li>
 <li style="margin-bottom: 8px;"><i style="text-decoration: underline wavy #f79768; text-decoration-thickness: 1.5px; text-underline-offset: 4px;">Kamias</i> - ALOCASIA: 99 Queer Writers on Plants and Nature (print)</li> 
 </ul>
+<br>
+<br>
+Art
+<br>
+<br>
+<ul style="list-style-type: disc; padding-left: 20px; margin-top: 12px;">
+<li style="margin-bottom: 8px;"><i style="text-decoration: underline wavy #f79768; text-decoration-thickness: 1.5px; text-underline-offset: 4px;">forthcoming</i></li>
+<br>
 <br>
