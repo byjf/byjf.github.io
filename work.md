@@ -9,8 +9,6 @@ is_contact: false
 <br>
 <br>
 Writing
-<br>
-<br>
 <ul style="list-style-type: disc; padding-left: 20px; margin-top: 12px;">
 <li style="margin-bottom: 8px;"><a href="https://timberjournal.org/archive/provincial-yearning/" target="_blank"><i>Provincial Yearning</i></a> - TIMBER</li>
 <li style="margin-bottom: 8px;"><i style="text-decoration: underline wavy #f79768; text-decoration-thickness: 1.5px; text-underline-offset: 4px;">urgencies</i> - The Harvard Advocate, Queer Zine (print)</li>
@@ -25,8 +23,6 @@ Writing
 <br>
 <br>
 Art
-<br>
-<br>
 <ul style="list-style-type: disc; padding-left: 20px; margin-top: 12px;">
 <li style="margin-bottom: 8px;"><i style="text-decoration: underline wavy #f79768; text-decoration-thickness: 1.5px; text-underline-offset: 4px;">forthcoming</i></li>
 <br>
