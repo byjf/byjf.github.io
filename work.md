@@ -18,8 +18,9 @@ Writing
 <li style="margin-bottom: 8px;"><a href="https://dialogist.org/poetry/2024-week-51-joefel-bolo" target="_blank"><i>Recedes; Afterglow</i></a> - DIALOGIST</li>
 <li style="margin-bottom: 8px;"><i style="text-decoration: underline wavy #f79768; text-decoration-thickness: 1.5px; text-underline-offset: 4px;">Soft Poem</i> - Ouch! Collective (print)</li>
 <li style="margin-bottom: 8px;"><a href="https://badapple.gay/2025/06/06/another-poem-about-the-gardener-and-the-boy/" target="_blank"><i>Another Poem About the Gardener and the Boy</i></a> - bad apple</li>
-<li style="margin-bottom: 8px;"><i style="text-decoration: underline wavy #f79768; text-decoration-thickness: 1.5px; text-underline-offset: 4px;">Kamias</i> - ALOCASIA: 99 Queer Writers on Plants and Nature (print)</li> 
+<li style="margin-bottom: 8px;"><i style="text-decoration: underline wavy #f79768; text-decoration-thickness: 1.5px; text-underline-offset: 4px;">Kamias</i> - ALOCASIA: 99 Queer Writers on Plants and Nature (print)</li>
 </ul>
+<br>
 Art
 <ul style="list-style-type: disc; padding-left: 20px; margin-top: 12px;">
 <li style="margin-bottom: 8px;"><i style="text-decoration: underline wavy #f79768; text-decoration-thickness: 1.5px; text-underline-offset: 4px;">forthcoming</i></li>
