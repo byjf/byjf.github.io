@@ -10,7 +10,7 @@ is_contact: false
 <br>
 Writing
 <ul style="list-style-type: disc; padding-left: 20px; margin-top: 12px;">
-<li style="margin-bottom: 8px;"><a href="https://timberjournal.org/archive/provincial-yearning/" target="_blank"><i>Provincial Yearning</i></a> - TIMBER</li>
+<li style="margin-bottom: 8px;"><a href="https://timberjournal.org/archive/provincial-yearning/" target="_blank" style="color: inherit !important;"><i>Provincial Yearning</i></a> - TIMBER</li>
 <li style="margin-bottom: 8px;"><i>urgencies</i> - The Harvard Advocate, Queer Zine (print)</li>
 <li style="margin-bottom: 8px;"><a href="https://www.cortlandreview.com/issue-95/joefel-bolo/" target="_blank"><i>I Worry About My Future</i></a> - The Cortland Review</li>
 <li style="margin-bottom: 8px;"><a href="https://www.mcneese.edu/thereview/2025/06/25/ricegay/" target="_blank"><i>Ricegay</i></a> - The McNeese Review/Boudin</li>
