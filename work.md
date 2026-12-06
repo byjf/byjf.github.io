@@ -19,6 +19,7 @@ is_contact: false
 <li style="margin-bottom: 8px;"><i>“Soft Poem”</i> - Ouch! Collective (print)</li>
 <li style="margin-bottom: 8px;"><a href="https://badapple.gay/2025/06/06/another-poem-about-the-gardener-and-the-boy/" target="_blank" style="color: inherit !important;"><i>“Another Poem About the Gardener and the Boy”</i></a> - bad apple</li>
 <li style="margin-bottom: 8px;"><i>“Kamias”</i> - ALOCASIA: 99 Queer Writers on Plants and Nature (print)</li>
+<li style="margin-bottom: 8px;"><a href="https://fifthwheelpress.com/anth5backend/bolo1" target="_blank" style="color: inherit !important;"><i>“Summer has Gone, I must Go”</i></a> - fifth wheel press</li>
 </ul>
 <br>
 <b>Art</b>
