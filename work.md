@@ -8,7 +8,7 @@ is_contact: false
 <br>
 <br>
 <br>
-Writing
+<b>Writing</b>
 <ul style="list-style-type: disc; padding-left: 20px; margin-top: 12px;">
 <li style="margin-bottom: 8px;"><a href="https://timberjournal.org/archive/provincial-yearning/" target="_blank" style="color: inherit !important;"><i>Provincial Yearning</i></a> - TIMBER</li>
 <li style="margin-bottom: 8px;"><i>urgencies</i> - The Harvard Advocate (print)</li>
@@ -21,7 +21,7 @@ Writing
 <li style="margin-bottom: 8px;"><i>Kamias</i> - ALOCASIA: 99 Queer Writers on Plants and Nature (print)</li>
 </ul>
 <br>
-Art
+<b>Art</b>
 <ul style="list-style-type: disc; padding-left: 20px; margin-top: 12px;">
 <li style="margin-bottom: 8px;"><i>forthcoming</i></li>
 <br>
