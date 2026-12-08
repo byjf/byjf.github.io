@@ -4,7 +4,7 @@ is_contact: false
 ---
 <br>
 <br>
-<mark style="background: transparent !important; border-bottom: 3px dotted #f79768; padding-bottom: 4px; letter-spacing: 0.05em; font-size: 20px;"><b>SELECTED PUBLICATIONS</b></mark>
+<mark style="background: transparent !important; border-bottom: 3px dotted #f97316; padding-bottom: 4px; letter-spacing: 0.05em; font-size: 20px;"><b>SELECTED PUBLICATIONS</b></mark>
 <br>
 <br>
 <br>
