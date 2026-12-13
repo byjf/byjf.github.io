@@ -7,8 +7,6 @@ is_contact: false
 <mark style="background: transparent !important; border-bottom: 3px dotted #f97316; padding-bottom: 4px; letter-spacing: 0.05em; font-size: 20px;"><b>SELECTED PUBLICATIONS</b></mark>
 <br>
 <br>
-<br>
-<b>Writing</b>
 <ul style="list-style-type: none; padding-left: 0px; margin-top: 12px;">
 <li style="margin-bottom: 8px;"><a href="https://timberjournal.org/archive/provincial-yearning/" target="_blank" style="color: inherit !important; text-decoration: underline !important; text-decoration-color: #f97316 !important; text-underline-offset: 3px">Provincial Yearning</a> - <i>TIMBER</i></li>
 <li style="margin-bottom: 8px;"><a href="https://www.sup.org/books/literary-studies-and-literature/mantis-journal-poetry-criticism-translation-0" target="_blank" style="color: inherit !important; text-decoration: underline !important; text-decoration-color: #f97316 !important; text-underline-offset: 3px">Look Around! There’s Movement!</a> - <i>Mantis at Stanford University (print)</i></li>
@@ -22,9 +20,5 @@ is_contact: false
 <li style="margin-bottom: 8px;"><a href="https://fifthwheelpress.com/anth5backend/bolo1" target="_blank" style="color: inherit !important; text-decoration: underline !important; text-decoration-color: #f97316 !important; text-underline-offset: 3px">Summer has Gone, I must Go</a> - <i>fifth wheel press</i></li>
 </ul>
 <br>
-<b>Art</b>
-<ul style="list-style-type: none; padding-left: 0px; margin-top: 12px;">
-<li style="margin-bottom: 8px;"><i>forthcoming</i></li>
-</ul>
 <br>
 <br>
