@@ -1,6 +1,6 @@
 ---
 layout: default
-is_contact: false
+title: Joefel Bolo | About
 ---
 <br>
 <br>
