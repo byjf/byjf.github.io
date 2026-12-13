@@ -9,5 +9,6 @@ is_contact: false
  <i>ANMLY</i></a> staff.
 </p>
 <br>
+<i><a href="mailto:contactjoefel@gmail.com">Contact</a> 
 <br>
 <br>
