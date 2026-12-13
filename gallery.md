@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Gallery
+title: Joefel Bolo | Gallery
 ---
 
 <style>
@@ -45,7 +45,6 @@ title: Gallery
   <img src="gallery/image7.webp" alt="Artwork 7" loading="lazy" decoding="async" draggable="false">
   <img src="gallery/image8.webp" alt="Artwork 8" loading="lazy" decoding="async" draggable="false">
 </div>
-<br>
 <br>
 <br>
 <br>
