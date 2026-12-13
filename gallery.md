@@ -36,14 +36,14 @@ title: Joefel Bolo | Gallery
 </style>
 
 <div class="wall" oncontextmenu="return false;">
-  <img src="gallery/image1.webp" alt="Artwork 1" fetchpriority="high" decoding="async" draggable="false">
-  <img src="gallery/image2.webp" alt="Artwork 2" fetchpriority="high" decoding="async" draggable="false">
-  <img src="gallery/image3.webp" alt="Artwork 3" loading="lazy" decoding="async" draggable="false">
-  <img src="gallery/image4.webp" alt="Artwork 4" loading="lazy" decoding="async" draggable="false">
-  <img src="gallery/image5.webp" alt="Artwork 5" loading="lazy" decoding="async" draggable="false">
-  <img src="gallery/image6.webp" alt="Artwork 6" loading="lazy" decoding="async" draggable="false">
-  <img src="gallery/image7.webp" alt="Artwork 7" loading="lazy" decoding="async" draggable="false">
-  <img src="gallery/image8.webp" alt="Artwork 8" loading="lazy" decoding="async" draggable="false">
+  <img src="gallery/image1.webp" alt="Image 1" fetchpriority="high" decoding="async" draggable="false">
+  <img src="gallery/image2.webp" alt="Image 2" fetchpriority="high" decoding="async" draggable="false">
+  <img src="gallery/image3.webp" alt="Image 3" fetchpriority="high" decoding="async" draggable="false">
+  <img src="gallery/image4.webp" alt="Image 4" fetchpriority="high" decoding="async" draggable="false">
+  <img src="gallery/image5.webp" alt="Image 5" loading="lazy" decoding="async" draggable="false">
+  <img src="gallery/image6.webp" alt="Image 6" loading="lazy" decoding="async" draggable="false">
+  <img src="gallery/image7.webp" alt="Image 7" loading="lazy" decoding="async" draggable="false">
+  <img src="gallery/image8.webp" alt="Image 8" loading="lazy" decoding="async" draggable="false">
 </div>
 <br>
 <br>
