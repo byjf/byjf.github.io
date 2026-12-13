@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Joefel Bolo | About
+title: Joefel Bolo | Writing
 ---
 <br>
 <br>
