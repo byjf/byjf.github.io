@@ -6,12 +6,13 @@ title: Joefel Bolo | Gallery
 <style>
   .wall {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     column-gap: 32px;
     row-gap: 48px;
-    max-width: 1360px;
+    max-width: 1520px;
+    width: 94%;
     margin: 0 auto;
-    padding: 48px 0 96px;
+    padding: 40px 0 96px;
     align-items: start;
   }
 
