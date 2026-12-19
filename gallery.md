@@ -6,31 +6,55 @@ title: Joefel Bolo | Gallery
 <style>
   .wall {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 32px 24px;
-    max-width: 520px;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 44px;
+    row-gap: 48px;
+    max-width: 1040px;
     margin: 0 auto;
-    padding: 24px 0;
+    padding: 48px 24px 96px;
+    align-items: start;
   }
+
   .wall img {
     width: 100%;
-    aspect-ratio: 1/1;
+    aspect-ratio: 3/4;
     object-fit: cover;
     object-position: top;
     display: block;
-    box-shadow: 5px 7px 15px rgba(0,0,0,.14);
+    box-shadow: 4px 6px 14px rgba(0, 0, 0, 0.18);
     pointer-events: none;
     user-select: none;
     -webkit-user-select: none;
     -webkit-touch-callout: none;
   }
-  @media (min-width: 650px) {
-    .wall img:nth-child(even) { margin-top: 24px; }
+
+  /* Desktop: Staggered gallery wall using real margin-top (zero overlap possible) */
+  @media (min-width: 900px) {
+    .wall img:nth-child(4n+1) { margin-top: 0px; }
+    .wall img:nth-child(4n+2) { margin-top: 28px; }
+    .wall img:nth-child(4n+3) { margin-top: 56px; }
+    .wall img:nth-child(4n+4) { margin-top: 14px; }
   }
-  @media (max-width: 649px) {
+
+  /* Tablet: 2 staggered columns */
+  @media (max-width: 899px) and (min-width: 550px) {
     .wall {
-      max-width: 320px;
+      grid-template-columns: repeat(2, 1fr);
+      max-width: 600px;
+      column-gap: 32px;
+      row-gap: 40px;
+    }
+    .wall img:nth-child(even) {
+      margin-top: 36px;
+    }
+  }
+
+  /* Mobile: Single clean column */
+  @media (max-width: 549px) {
+    .wall {
       grid-template-columns: 1fr;
+      max-width: 320px;
+      row-gap: 36px;
     }
   }
 </style>
@@ -45,6 +69,3 @@ title: Joefel Bolo | Gallery
   <img src="gallery/image7.webp" alt="Image 7" loading="lazy" decoding="async" draggable="false">
   <img src="gallery/image8.webp" alt="Image 8" loading="lazy" decoding="async" draggable="false">
 </div>
-<br>
-<br>
-<br>
