@@ -7,11 +7,11 @@ title: Joefel Bolo | Gallery
   .wall {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    column-gap: 44px;
+    column-gap: 32px;
     row-gap: 48px;
-    max-width: 1040px;
+    max-width: 1360px;
     margin: 0 auto;
-    padding: 48px 24px 96px;
+    padding: 48px 0 96px;
     align-items: start;
   }
 
