@@ -75,7 +75,7 @@ title: Joefel Bolo | Gallery
   }
 
   /* Desktop ONLY: Full-screen breakout + 3 staggered columns */
-  @media (min-width: 900px) {
+  @media (min-width: 700px) {
     .gallery-header,
     .wall {
       width: 96vw;
@@ -126,46 +126,16 @@ title: Joefel Bolo | Gallery
 <div class="wall" oncontextmenu="return false;">
   <figure class="art-card">
     <img src="/gallery/image1.webp" alt="Artwork Title 1" fetchpriority="high" decoding="async" draggable="false">
-    <figcaption>Artwork Title 1 <span>2026</span></figcaption>
+    <figcaption>Repolyo <span>digital photograph</span></figcaption>
   </figure>
 
   <figure class="art-card">
     <img src="/gallery/image2.webp" alt="Artwork Title 2" fetchpriority="high" decoding="async" draggable="false">
-    <figcaption>Artwork Title 2 <span>2026</span></figcaption>
+    <figcaption>Tilapia <span>digital photograph</span></figcaption>
   </figure>
 
   <figure class="art-card">
     <img src="/gallery/image3.webp" alt="Artwork Title 3" fetchpriority="high" decoding="async" draggable="false">
-    <figcaption>Artwork Title 3 <span>2026</span></figcaption>
-  </figure>
-
-  <figure class="art-card">
-    <img src="/gallery/image4.webp" alt="Artwork Title 4" loading="lazy" decoding="async" draggable="false">
-    <figcaption>Artwork Title 4 <span>2026</span></figcaption>
-  </figure>
-
-  <figure class="art-card">
-    <img src="/gallery/image5.webp" alt="Artwork Title 5" loading="lazy" decoding="async" draggable="false">
-    <figcaption>Artwork Title 5 <span>2026</span></figcaption>
-  </figure>
-
-  <figure class="art-card">
-    <img src="/gallery/image6.webp" alt="Artwork Title 6" loading="lazy" decoding="async" draggable="false">
-    <figcaption>Artwork Title 6 <span>2026</span></figcaption>
-  </figure>
-
-  <figure class="art-card">
-    <img src="/gallery/image7.webp" alt="Artwork Title 7" loading="lazy" decoding="async" draggable="false">
-    <figcaption>Artwork Title 7 <span>2026</span></figcaption>
-  </figure>
-
-  <figure class="art-card">
-    <img src="/gallery/image8.webp" alt="Artwork Title 8" loading="lazy" decoding="async" draggable="false">
-    <figcaption>Artwork Title 8 <span>2026</span></figcaption>
-  </figure>
-
-  <figure class="art-card">
-    <img src="/gallery/image8.webp" alt="Artwork Title 8" loading="lazy" decoding="async" draggable="false">
-    <figcaption>Artwork Title 9 <span>2026</span></figcaption>
+    <figcaption>Uong <span>digital photograph</span></figcaption>
   </figure>
 </div>
