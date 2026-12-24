@@ -120,22 +120,37 @@ title: Joefel Bolo | Gallery
 
 <header class="gallery-header">
   <h1>Gallery</h1>
-  <p>Working page</p>
+  <p>work-in-progress</p>
 </header>
 
 <div class="wall" oncontextmenu="return false;">
   <figure class="art-card">
     <img src="/gallery/image1.webp" alt="Artwork Title 1" fetchpriority="high" decoding="async" draggable="false">
-    <figcaption>Repolyo <span>digital photograph</span></figcaption>
+    <figcaption>The Center <span>digital</span></figcaption>
   </figure>
 
   <figure class="art-card">
     <img src="/gallery/image2.webp" alt="Artwork Title 2" fetchpriority="high" decoding="async" draggable="false">
-    <figcaption>Tilapia <span>digital photograph</span></figcaption>
+    <figcaption>Tilapia <span>digital</span></figcaption>
   </figure>
 
   <figure class="art-card">
     <img src="/gallery/image3.webp" alt="Artwork Title 3" fetchpriority="high" decoding="async" draggable="false">
-    <figcaption>Uong <span>digital photograph</span></figcaption>
+    <figcaption>Rattan <span>digital</span></figcaption>
+  </figure>
+
+  <figure class="art-card">
+    <img src="/gallery/image4.webp" alt="Artwork Title 3" loading="lazy" decoding="async" draggable="false">
+    <figcaption>Green Spot <span>ecoprinting on paper</span></figcaption>
+  </figure>
+
+  <figure class="art-card">
+    <img src="/gallery/image5.webp" alt="Artwork Title 3" loading="lazy" decoding="async" draggable="false">
+    <figcaption>In The Dream In Which I Am The Dress with Tails <span>ink and watercolor</span></figcaption>
+  </figure>
+
+  <figure class="art-card">
+    <img src="/gallery/image6.webp" alt="Artwork Title 3" loading="lazy" decoding="async" draggable="false">
+    <figcaption>New Creatures <span>watercolor</span></figcaption>
   </figure>
 </div>
