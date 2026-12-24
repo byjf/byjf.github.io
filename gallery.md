@@ -140,17 +140,17 @@ title: Joefel Bolo | Gallery
   </figure>
 
   <figure class="art-card">
-    <img src="/gallery/image4.webp" alt="Artwork Title 3" loading="lazy" decoding="async" draggable="false">
+    <img src="/gallery/image4.webp" alt="Artwork Title 3" fetchpriority="high" decoding="async" draggable="false">
     <figcaption>Green Spot <span>ecoprinting on paper</span></figcaption>
   </figure>
 
   <figure class="art-card">
-    <img src="/gallery/image5.webp" alt="Artwork Title 3" loading="lazy" decoding="async" draggable="false">
+    <img src="/gallery/image5.webp" alt="Artwork Title 3" fetchpriority="high" decoding="async" draggable="false">
     <figcaption>I Am The Dress With Tails <span>ink and watercolor</span></figcaption>
   </figure>
 
   <figure class="art-card">
-    <img src="/gallery/image6.webp" alt="Artwork Title 3" loading="lazy" decoding="async" draggable="false">
+    <img src="/gallery/image6.webp" alt="Artwork Title 3" fetchpriority="high" decoding="async" draggable="false">
     <figcaption>New Creatures <span>watercolor</span></figcaption>
   </figure>
 </div>
