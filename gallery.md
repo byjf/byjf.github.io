@@ -141,7 +141,7 @@ title: Joefel Bolo | Gallery
 
   <figure class="art-card">
     <img src="/gallery/image4.webp" alt="Artwork Title 3" fetchpriority="high" decoding="async" draggable="false">
-    <figcaption>Green Spot <span>ecoprinting on paper</span></figcaption>
+    <figcaption>Green Spot <span>ecoprinting & watercolor</span></figcaption>
   </figure>
 
   <figure class="art-card">
