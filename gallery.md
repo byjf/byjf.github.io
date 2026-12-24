@@ -146,7 +146,7 @@ title: Joefel Bolo | Gallery
 
   <figure class="art-card">
     <img src="/gallery/image5.webp" alt="Artwork Title 3" loading="lazy" decoding="async" draggable="false">
-    <figcaption>In The Dream In Which I Am The Dress with Tails <span>ink and watercolor</span></figcaption>
+    <figcaption>I Am The Dress With Tails <span>ink and watercolor</span></figcaption>
   </figure>
 
   <figure class="art-card">
