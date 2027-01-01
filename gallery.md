@@ -131,7 +131,7 @@ title: Joefel Bolo | Gallery
 
   <figure class="art-card">
     <img src="/gallery/image2.webp" alt="Artwork 2" fetchpriority="high" decoding="async" draggable="false">
-    <figcaption>The Offering a <span>ㅤ</span></figcaption>
+    <figcaption>The Offering <span>ㅤ</span></figcaption>
   </figure>
 
   <figure class="art-card">
