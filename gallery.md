@@ -120,37 +120,67 @@ title: Joefel Bolo | Gallery
 
 <header class="gallery-header">
   <h1>Gallery</h1>
-  <p>work-in-progress</p>
+  <p>selected art</p>
 </header>
 
 <div class="wall" oncontextmenu="return false;">
   <figure class="art-card">
-    <img src="/gallery/image1.webp" alt="Artwork Title 1" fetchpriority="high" decoding="async" draggable="false">
-    <figcaption>The Center <span>digital</span></figcaption>
+    <img src="/gallery/image1.webp" alt="Artwork 1" fetchpriority="high" decoding="async" draggable="false">
+    <figcaption>Flying Hangers and the Horse <span>ㅤ</span></figcaption>
   </figure>
 
   <figure class="art-card">
-    <img src="/gallery/image2.webp" alt="Artwork Title 2" fetchpriority="high" decoding="async" draggable="false">
-    <figcaption>Tilapia <span>digital</span></figcaption>
+    <img src="/gallery/image2.webp" alt="Artwork 2" fetchpriority="high" decoding="async" draggable="false">
+    <figcaption>The Offering a <span>ㅤ</span></figcaption>
   </figure>
 
   <figure class="art-card">
-    <img src="/gallery/image3.webp" alt="Artwork Title 3" fetchpriority="high" decoding="async" draggable="false">
-    <figcaption>Rattan <span>digital</span></figcaption>
+    <img src="/gallery/image3.webp" alt="Artwork 3" fetchpriority="high" decoding="async" draggable="false">
+    <figcaption>Tasa  <span>ㅤ</span></figcaption>
   </figure>
 
   <figure class="art-card">
-    <img src="/gallery/image4.webp" alt="Artwork Title 3" fetchpriority="high" decoding="async" draggable="false">
-    <figcaption>Green Spot <span>ecoprinting & watercolor</span></figcaption>
+    <img src="/gallery/image4.webp" alt="Artwork 4" fetchpriority="high" decoding="async" draggable="false">
+    <figcaption>Hurt <span>ㅤ</span>ㅤ</figcaption>
   </figure>
 
   <figure class="art-card">
-    <img src="/gallery/image5.webp" alt="Artwork Title 3" fetchpriority="high" decoding="async" draggable="false">
-    <figcaption>I Am The Dress With Tails <span>watercolor</span></figcaption>
+    <img src="/gallery/image5.webp" alt="Artwork 5" fetchpriority="high" decoding="async" draggable="false">
+    <figcaption>Pusa pusa <span>ㅤ</span></figcaption>
   </figure>
 
   <figure class="art-card">
-    <img src="/gallery/image6.webp" alt="Artwork Title 3" fetchpriority="high" decoding="async" draggable="false">
-    <figcaption>New Creatures <span>watercolor</span></figcaption>
+    <img src="/gallery/image6.webp" alt="Artwork 6" fetchpriority="high" decoding="async" draggable="false">
+    <figcaption>Green Spot <span>ㅤ</span></figcaption>
+  </figure>
+  
+  <figure class="art-card">
+    <img src="/gallery/image7.webp" alt="Artwork 7" fetchpriority="high" decoding="async" draggable="false">
+    <figcaption>I Am The Dress With Tails <span>ㅤ</span></figcaption>
+  </figure>
+
+   <figure class="art-card">
+    <img src="/gallery/image8.webp" alt="Artwork 8" fetchpriority="high" decoding="async" draggable="false">
+    <figcaption>Kamias <span>ㅤ</span></figcaption>
+  </figure>
+
+  <figure class="art-card">
+    <img src="/gallery/image9.webp" alt="Artwork 9" fetchpriority="high" decoding="async" draggable="false">
+    <figcaption>Dream of a New Raflesia <span>ㅤ</span></figcaption>
+  </figure>
+  
+  <figure class="art-card">
+    <img src="/gallery/image10.webp" alt="Artwork 10" fetchpriority="high" decoding="async" draggable="false">
+    <figcaption>The Eye <span>ㅤ</span></figcaption>
+  </figure>
+
+  <figure class="art-card">
+    <img src="/gallery/image11.webp" alt="Artwork 11" fetchpriority="high" decoding="async" draggable="false">
+    <figcaption>New Creatures <span>ㅤ</span></figcaption>
+  </figure>
+
+  <figure class="art-card">
+    <img src="/gallery/image12.webp" alt="Artwork 12" fetchpriority="high" decoding="async" draggable="false">
+    <figcaption>To weave <span>ㅤ</span></figcaption>
   </figure>
 </div>
