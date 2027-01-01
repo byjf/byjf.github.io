@@ -75,7 +75,7 @@ title: Joefel Bolo | Gallery
   }
 
   /* Desktop ONLY: Full-screen breakout + 3 staggered columns */
-  @media (min-width: 700px) {
+  @media (min-width: 900px) {
     .gallery-header,
     .wall {
       width: 96vw;
