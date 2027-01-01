@@ -120,7 +120,7 @@ title: Joefel Bolo | Gallery
 
 <header class="gallery-header">
   <h1>Gallery</h1>
-  <p>selected art</p>
+  <p>selected paintings</p>
 </header>
 
 <div class="wall" oncontextmenu="return false;">
